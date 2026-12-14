@@ -3,5 +3,6 @@
   "accentColor": "#ff5291",
   "enabledCssSnippets": [
     "custom-highlight"
-  ]
+  ],
+  "showRibbon": true
 }
