@@ -1,10 +1,37 @@
 - [ ] Plan meeting Berit, verhuizing code (auto pushes?), github organisatie
 - [ ] Touching of fingers dont work on random moments, maybe not use the face semantic moment calculation, just use the moment we click it? Only on new machine?
-- [ ] Add functions pop up, like turn 180 (toggle?), fix feet.
+- [x] Add functions pop up, like turn 180 (toggle?), fix feet.
 - [ ] Turning movement is hard for location correction tool: 1638 (slim)
-- [ ] Fix feet / legs
-- [ ] Bake & finish not baking to correct location
-- [ ] hand form b, fingers tips not aligned well.
+- [x] Fix feet / legs
+- [x] Bake & finish not baking to correct location
+- [ ] handform b, fingers tips not aligned well.
+- [ ] from continued checkpoint back to handposetimeline?
+- [ ] make handshape SA (like in coffee)
+- [ ] What to do with case differences like "Waar" (w = fv) and "Wiebelen" (w =/= fv). Maybe its based on if its followed by a vowel versus flat vowel
+- [x] make multiple versions of n (for the ending of a word when its more chill)
+- [ ] Contact a logopedist/phonologe
+	- [ ] phonologist: titia benders
+	- [ ] logopedist: esther otto (auris)
+- [ ] we have no viseme for ɵ (the u in suf for example)
+- [ ] using the s depends on its surrounding phonemes
+- [x] Floris vragen over cameras verplaatsen
+- [ ] Make the cone (finger contexts) spheres so we can define finger tip / finger pillow etc?
+	do we need this if we can minus instead
+- [ ] k makes jaw movement accelerate more (kamer, amer)
+- [ ] if k, r, g are surrounded by vowels, usually schwa is good enough
+- [ ] sonority?
+- [ ] e-r, can we do schwa to little schwa?
+- [ ] come up with timing method so not every viseme is the same length
+
+
+### Paper plans
+post processing tool paper (mondbeeld)
+empirisch onderzoek avatar mondbeeld perceptie (thesis)
+totale paper (mondbeeld)
+
+
+
+
 ### Optimization pipelines
 _Hand poses:_
 - [x] Add Beak snavel, H handform 
