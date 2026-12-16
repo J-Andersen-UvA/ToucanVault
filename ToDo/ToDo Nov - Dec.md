@@ -23,8 +23,11 @@
 - [ ] e-r, can we do schwa to little schwa?
 - [ ] come up with timing method so not every viseme is the same length
 
-- [ ] Answer email abt data
+- [x] Answer email abt data
 
+
+### Meeting 17 Dec
+- [ ] Github organisation for signlab?
 
 ### Paper plans
 post processing tool paper (mondbeeld)
