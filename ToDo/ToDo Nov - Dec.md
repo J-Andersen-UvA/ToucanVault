@@ -17,6 +17,7 @@
 - [x] Floris vragen over cameras verplaatsen
 - [ ] Make the cone (finger contexts) spheres so we can define finger tip / finger pillow etc?
 	do we need this if we can minus instead
+- [ ] Less pronounced sz
 - [ ] k makes jaw movement accelerate more (kamer, amer)
 - [ ] if k, r, g are surrounded by vowels, usually schwa is good enough
 - [ ] sonority?
